@@ -118,7 +118,7 @@ const HeroOverview = () => {
         <div className="hidden sm:block absolute -left-5 -bottom-4 w-36 rounded-2xl bg-white shadow-lg border border-gray-100 p-3 animate-fadeUp">
           <div className="text-[10px] text-gray-500 mb-1">Usability Score</div>
           <div className="flex items-end gap-1">
-            <div className="text-xl font-semibold text-edBlue">3.8</div>
+            <div className="text-xl font-semibold text-edBlue">4.5</div>
             <div className="text-[10px] text-gray-400">/ 5</div>
           </div>
           <p className="text-[10px] text-gray-500 mt-1">
